@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLearn - Jifunze Technologia za Kompyuta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #20c997;
+            --accent-color: #fd7e14;
+            --dark-color: #212529;
+            --light-bg: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-bg);
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.8rem;
+            color: var(--primary-color) !important;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .hero-section p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+        }
+        
+        .btn-cta {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            transition: transform 0.3s;
+        }
+        
+        .btn-cta:hover {
+            transform: scale(1.05);
+            color: white;
+            background-color: #e76a0b;
+        }
+        
+        .course-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .course-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .course-card .card-title {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        
+        .course-card .badge {
+            background-color: var(--secondary-color);
+            padding: 8px 15px;
+            font-size: 0.9rem;
+        }
+        
+        .section-title {
+            color: var(--dark-color);
+            font-weight: bold;
+            margin-bottom: 50px;
+            text-align: center;
+            font-size: 2.5rem;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 80px 0;
+            margin-top: 80px;
+        }
+        
+        .social-links a {
+            font-size: 2.5rem;
+            margin: 0 15px;
+            color: white;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-laptop-code"></i> TechLearn</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Nyumbani</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Kozi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Kuhusu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Mawasiliano</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1>Jifunze Technologia za Kompyuta</h1>
+            <p>Kozi bora za kompyuta, software, lugha za programu na mengi zaidi!</p>
+            <a href="#courses" class="btn btn-cta btn-lg">Angalia Kozi Zetu</a>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="container my-5 py-5">
+        <h2 class="section-title"><i class="fas fa-book"></i> Kozi Zetu</h2>
+        <div class="row g-4">
+            
+            <!-- Course 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=200&fit=crop" class="card-img-top" alt="Computer Basics">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">BEGINNER</span>
+                        <h5 class="card-title">Computer Basics</h5>
+                        <p class="card-text">Jifunze misingi ya kutumia kompyuta, system operations, na stakabadhi za msingi.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Windows & macOS</li>
+                            <li><i class="fas fa-check text-success"></i> File Management</li>
+                            <li><i class="fas fa-check text-success"></i> MS Office Suite</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400&h=200&fit=crop" class="card-img-top" alt="Programming">
+                    <div class="card-body">
+                        <span class="badge bg-warning mb-2">INTERMEDIATE</span>
+                        <h5 class="card-title">Programming Languages</h5>
+                        <p class="card-text">Lugha za programu: Python, JavaScript, Java, C++ na zaidi.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Python Fundamentals</li>
+                            <li><i class="fas fa-check text-success"></i> JavaScript ES6+</li>
+                            <li><i class="fas fa-check text-success"></i> Projects zilizoishi</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=200&fit=crop" class="card-img-top" alt="Web Development">
+                    <div class="card-body">
+                        <span class="badge bg-info mb-2">POPULAR</span>
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">Jenga websites na HTML, CSS, JavaScript, React, Node.js na zaidi.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Frontend & Backend</li>
+                            <li><i class="fas fa-check text-success"></i> Database Design</li>
+                            <li><i class="fas fa-check text-success"></i> Deployment</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=200&fit=crop" class="card-img-top" alt="Software Engineering">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">ADVANCED</span>
+                        <h5 class="card-title">Software Engineering</h5>
+                        <p class="card-text">Mafunzo ya kina kwenye Software Development Lifecycle na methodologies.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Agile & Scrum</li>
+                            <li><i class="fas fa-check text-success"></i> Git & Version Control</li>
+                            <li><i class="fas fa-check text-success"></i> Testing</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=200&fit=crop" class="card-img-top" alt="Cybersecurity">
+                    <div class="card-body">
+                        <span class="badge bg-dark mb-2">EXPERT</span>
+                        <h5 class="card-title">Cybersecurity</h5>
+                        <p class="card-text">Linda mifumo na data. Ethical hacking, network security na threats.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Network Security</li>
+                            <li><i class="fas fa-check text-success"></i> Ethical Hacking</li>
+                            <li><i class="fas fa-check text-success"></i> Risk Assessment</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=200&fit=crop" class="card-img-top" alt="Data Science">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">TRENDING</span>
+                        <h5 class="card-title">Data Science</h5>
+                        <p class="card-text">Data analysis, machine learning, AI na visualization tools.</p>
+                        <ul class="list-unstyled small">
+                            <li><i class="fas fa-check text-success"></i> Python for Data Science</li>
+                            <li><i class="fas fa-check text-success"></i> Machine Learning</li>
+                            <li><i class="fas fa-check text-success"></i> Power BI & Tableau</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary mt-2">Jisajili Sasa</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5" style="background: white;">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-info-circle"></i> Kuhusu TechLearn</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Mbali na Kozi za Technologia</h4>
+                    <p class="lead">Tunatoa mafunzo ya kitaaluma katika nyanja zote za technologia ya kompyuta. Walimu wetu ni wataalamu wenye uzoefu wa miaka mingi.</p>
+                    <p>Wafanyakazi wetu wanafundisha kwa lugha rahisi ya kueleweka, na kukidhi mahitaji ya kila mwanafunzi. Unapofundisha na TechLearn, unajitegemea katika soko la kazi.</p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check-circle text-success"></i> Muda wa kujifunza wa miezi 3-6</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Certificate kutambulwa</li>
+                        <li><i class="fas fa-check-circle text-success"></i> Support ya maisha</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&h=300&fit=crop" class="img-fluid rounded shadow" alt="Our Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title text-white"><i class="fas fa-headset"></i> Wasiliana Nasi</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h4><i class="fas fa-envelope"></i> Tuma ujumbe</h4>
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Jina lako" required>
+                        <input type="email" class="form-control mb-3" placeholder="Email yako" required>
+                        <textarea class="form-control mb-3" rows="4" placeholder="Ujumbe wako" required></textarea>
+                        <button type="submit" class="btn btn-warning btn-lg">Tuma Ujumbe</button>
+                    </form>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h4><i class="fas fa-phone"></i> Mawasiliano Mengine</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Mtaa wa Tech, Dar es Salaam, Tanzania</p>
+                    <p><i class="fas fa-phone-alt"></i> +255 696201744</p>
+                    <p><i class="fas fa-envelope-open"></i> info@techlearn.co.tz</p>
+                    
+                    <h5 class="mt-4">Fuata kwenye Social Media:</h5>
+                    <div class="social-links">
+                        <a href="https://wa.me/255712345678" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com/techlearn" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/techlearn" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://youtube.com/techlearn" target="_blank" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://tiktok.com/@techlearn" target="_blank" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TechLearn. Haki zote zimehifadhiwa.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/255712345678?text=Habari,%20nisingependa%20kujua%20zaidi%20kuhusu%20kozi%20zenyu." 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
